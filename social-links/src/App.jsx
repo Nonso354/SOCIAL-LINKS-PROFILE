@@ -10,7 +10,7 @@ function App() {
     <>
       <section className="hero">
         <div className="hero-content">
-          <div>
+          <div className="hero-img">
             <img src={heroImg} alt="Profile" />
           </div>
           <div>

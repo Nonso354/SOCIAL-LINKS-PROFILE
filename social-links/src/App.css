@@ -10,6 +10,12 @@
 
 .hero img {
   border-radius: 100%;
+  height:clamp(5rem, 4vw, 10rem);
+  width:clamp(5rem, 4vw, 10rem);
+}
+
+.hero-img {
+ 
 }
 
 .hero-content {
@@ -56,7 +62,7 @@
 .hero-links a {
   color: white;
   text-decoration: none;
-  font-size: clamp(1.25rem, 4vw, 1.5rem);
+  font-size: clamp(0.5rem, 4vw, 1rem);
   padding: 0.5rem;
   font-weight: 500;
 }
